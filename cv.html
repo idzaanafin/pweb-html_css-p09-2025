@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Sule Sutisna</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Montserrat', sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .header {
+      background: #f44336;
+      color: rgb(8, 8, 8);
+      padding: 40px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .header img {
+      width: 150px;
+      height: 210px;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+      border: 4px solid #ffffff;   /* warna putih */
+    }
+
+    .header-text h1 {
+      margin: 0;
+      font-size: 45px;
+      line-height: 1.2;
+    }
+    
+    .header-text h1 b {
+      font-weight: 700;
+    }
+    
+    .header-text p {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+
+    .contact {
+      margin-top: 15px;
+      font-size: 20px;
+    }
+    
+    .contact p {
+      margin: 5px 0;
+    }
+    
+    .contact i {
+      margin-right: 8px;
+      width: 16px;
+      text-align: center;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      padding: 40px;
+      gap: 40px;
+    }
+
+    .section {
+      flex: 1;
+    }
+
+    .section h2 {
+      color: #0d47a1;
+      font-size: 25px;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #0d47a1;
+      padding-bottom: 5px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #f44336;
+      color: rgb(241, 235, 235);
+      padding: 3px 10px;
+      border-radius: 15px;
+      font-size: 15px;
+      margin-bottom: 5px;
+    }
+
+    .skills span {
+      display: inline-block;
+      border: 2px solid black;
+      padding: 5px 10px;
+      margin: 5px 5px 0 0;
+      border-radius: 15px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    
+    .skills span:hover {
+      background: #f44336;
+      color: white;
+    }
+
+    /* Language dengan progress bar yang lebih responsif */
+    .language-item {
+      margin-bottom: 25px;
+      position: relative;
+    }
+    
+    .language-item strong {
+      font-size: 16px;
+      display: block;
+      margin-bottom: 5px;
+    }
+    
+    .language-level {
+      position: absolute;
+      right: 0;
+      top: 0;
+      font-size: 14px;
+      color: #666;
+    }
+    
+    .progress-container {
+      width: 100%;
+      height: 20px;
+      border: 2px solid #f44336;
+      border-radius: 10px;
+      margin-top: 5px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .progress-bar {
+      height: 100%;
+      background: #f44336;
+      border-radius: 8px;
+      transition: width 0.5s ease;
+    }
+    
+    /* Hover efek */
+    .progress-container:hover .progress-bar {
+      opacity: 0.8;
+    }
+    
+    /* Responsive design */
+    @media (max-width: 768px) {
+      .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+      }
+      
+      .container {
+        flex-direction: column;
+        padding: 20px;
+        gap: 30px;
+      }
+      
+      .header-text h1 {
+        font-size: 28px;
+      }
+      
+      .section h2 {
+        font-size: 18px;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .header {
+        padding: 20px 15px;
+      }
+      
+      .header img {
+        width: 100px;
+        height: 100px;
+      }
+      
+      .header-text h1 {
+        font-size: 24px;
+      }
+      
+      .container {
+        padding: 15px;
+      }
+      
+      .language-level {
+        position: static;
+        display: block;
+        margin-top: 3px;
+      }
+    }
+  </style>
+  <script src="https://kit.fontawesome.com/7f02d5c23b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <div class="header">
+    <img src="sule.png" alt="profile">
+    <div class="header-text">
+      <h1>Hello, I'm <br> <b>Sule Sutisna</b></h1>
+      <p>Im a prikitiw</p>
+      <div class="contact">
+        <p><i class="fas fa-phone"></i> +62872548263844</p>
+        <p><i class="fas fa-envelope"></i> suleprikitiiw@gmail.com</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Left -->
+    <div class="section">
+      <h2>EDUCATION</h2>
+      <span class="badge">May 2024</span>
+      <p><b>SMA 1 Vatikan</b></p>
+      <span class="badge">May 2024</span>
+      <p><b>Universitas Sukses Lancar Rezeki</b> - Departemen Pengangguran</p>
+
+      <h2>SKILLS</h2>
+      <div class="skills">
+        <span>Design</span>
+        <span>Branding</span>
+        <span>Web Development</span>
+      </div>
+
+      <h2>LANGUAGE</h2>
+      <div class="language-item">
+        <strong>Indonesia</strong>
+        <span class="language-level">Native</span>
+        <div class="progress-container">
+          <div class="progress-bar" style="width: 100%;"></div>
+        </div>
+      </div>
+
+      <div class="language-item">
+        <strong>English</strong>
+        <span class="language-level">Intermediate</span>
+        <div class="progress-container">
+          <div class="progress-bar" style="width: 70%;"></div>
+        </div>
+      </div>
+
+      <div class="language-item">
+        <strong>Filipino</strong>
+        <span class="language-level">Intermediate</span>
+        <div class="progress-container">
+          <div class="progress-bar" style="width: 60%;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right -->
+    <div class="section">
+      <h2>EXPERIENCE</h2>
+      <span class="badge">Nov 2024 - Feb 2025</span>
+      <p><b>Freelance</b></p>
+      <p>Creative Intern<br>I'm learning many expereinces such as designing in figma and learning many ai tools for desinging.</p>
+
+      <span class="badge">May 2024 - Now</span>
+      <p><b>College Organization</b></p>
+      <p>Head Staff of Internal<br>I'am currently still working on some event on this organization.</p>
+
+      <span class="badge">Jun 2023 - Aug 2023</span>
+      <p><b>Study Excursion</b></p>
+      <p>Japan Study Excurursion 2023<br>I'm learning many things on this event, especially the cultures on it and learning how they study effectively on school</p>
+    </div>
+  </div>
+
+</body>
+</html>
