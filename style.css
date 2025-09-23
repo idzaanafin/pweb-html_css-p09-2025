@@ -105,6 +105,7 @@ body {
   padding: 20px;
   min-width: 200px;
   box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease; /* Efek transisi halus */
 }
 .category h3 {
   color: #0066ff;
@@ -115,6 +116,23 @@ body {
 }
 .category li {
   margin-bottom: 6px;
+}
+
+/* Efek Hover untuk Kategori */
+.category:hover {
+  background-color: #0066ff; /* Warna biru saat hover */
+  color: white; /* Teks putih agar kontras */
+  transform: translateY(-5px); /* Efek angkat sedikit */
+  box-shadow: 0 8px 20px rgba(0,102,255,0.3); /* Bayangan lebih besar */
+}
+
+/* Pastikan teks dalam kategori juga berubah warna saat hover */
+.category:hover h3 {
+  color: white; /* Judul menjadi putih */
+}
+
+.category:hover li {
+  color: rgba(255,255,255,0.9); /* Item list menjadi putih transparan */
 }
 
 /* Responsiveness */
