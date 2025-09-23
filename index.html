@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Ferdinan Sule</title>
+  <!-- <link rel="stylesheet" href="style.css"> -->
+
+  <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  body {    
+    background: #f5f6f7;
+    color: #333;    
+  }
+  .container{
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    /* width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: red;*/        
+  }
+
+  .intro{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    /* display: flex; */
+    /* flex-direction: row; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* text-align: center; */
+    /* margin-bottom: 20px; */
+    /* gap: 40px; */
+
+  }
+
+  .profile-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    width: 60%;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  .profile-img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+  }
+
+  .name {
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  .pronoun {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+  }
+
+  .social-links {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .social-links .btn {
+    background: #ff5a3c;
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  .social-links .btn:hover {
+    background: #e14b2f;
+  }
+
+  /* Teks intro */
+  .intro-text p {
+    margin-bottom: 8px;
+    font-size: 30px;
+    
+  }
+
+  .intro-text strong {
+    font-weight: 700;
+    font-weight: bold;
+  }
+
+  .highlight {
+    font-size: 36px;
+    font-weight: 800;
+    color: #0066ff;
+    margin-bottom: 12px;
+  }
+  
+  .cv-btn {
+    display: inline-block;
+    background: #ff5a3c;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin: 12px 0;
+    transition: 0.3s;
+  }
+
+  .cv-btn:hover {
+    background: #e14b2f;
+  }
+
+  .desc {
+    max-width: 400px;
+    font-size: 15px;
+    color: #555;
+  }
+  </style>
+</head>
+
+
+<body>
+  <div class="container">
+    <div class="intro">    
+      <div class="profile-card">
+        <img src="assets/profil.svg" alt="Foto Profil" class="profile-img">
+        <h2 class="name">Ferdinan Sule</h2>
+        <p class="pronoun">He/Him</p>
+        <div class="social-links">
+          <a href="#" class="btn">Instagram</a>
+          <a href="#" class="btn">Youtube</a>
+        </div>
+      </div>
+      
+      <div class="intro-text">
+        <p style="font-size: 72px;">Hello</p>
+        <p><strong>my name is</strong></p>
+        <h1 class="highlight">Ferdinan Sule</h1>
+
+        <p>click here to see my CV</p>
+        <a href="#" class="btn cv-btn">CV prikitiew</a>
+        <p class="desc" style="max-width: fit-content;">
+          lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+</html>

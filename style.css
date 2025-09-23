@@ -1,0 +1,125 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Container utama */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 30px;
+}
+
+/* Card profil */
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  max-width: 250px;
+  flex: 1;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.profile-img {
+  width: 100%;
+  border-radius: 10px;
+}
+.card h2 {
+  margin: 10px 0 5px;
+}
+.pronoun {
+  color: gray;
+  font-size: 14px;
+}
+.socials {
+  margin-top: 15px;
+}
+.btn {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  text-decoration: none;
+  margin: 5px;
+  color: white;
+}
+.instagram { background: #e4405f; }
+.youtube { background: #ff0000; }
+.cv { background: #ff5733; }
+
+/* Intro */
+.intro {
+  flex: 2;
+  max-width: 500px;
+}
+.intro h1 {
+  font-size: 40px;
+}
+.intro .highlight {
+  font-size: 30px;
+  font-weight: bold;
+  color: #0066ff;
+}
+.cv-link {
+  color: #444;
+  text-decoration: underline;
+  font-size: 14px;
+}
+.desc {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Projects */
+.projects {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+}
+.projects h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #e74c3c;
+}
+.project-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.category {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  min-width: 200px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.category h3 {
+  color: #0066ff;
+  margin-bottom: 10px;
+}
+.category ul {
+  list-style: none;
+}
+.category li {
+  margin-bottom: 6px;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .intro h1 { font-size: 28px; }
+  .intro .highlight { font-size: 22px; }
+  .container { flex-direction: column; align-items: center; }
+}
