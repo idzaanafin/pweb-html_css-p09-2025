@@ -276,7 +276,7 @@ body {
 
 
 .contact {
-  background: #f26522; /* orange utama */
+  background: #e14b2f; /* orange utama */
   padding: 30px 20px;
   border-radius: 6px;
   color: white;
@@ -298,17 +298,17 @@ body {
 
 .contact input,
 .contact textarea {
-  background: #ff8c55; /* orange lebih terang */
+  background: #ffffff; /* orange lebih terang */
   border: none;
   border-radius: 2px;
   padding: 12px;
   font-size: 14px;
-  color: white;
+  color: #fbe4d5;
 }
 
 .contact input::placeholder,
 .contact textarea::placeholder {
-  color: white;
+  color: #e14b2f;
   opacity: 0.8;
 }
 
