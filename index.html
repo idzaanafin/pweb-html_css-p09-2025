@@ -20,28 +20,13 @@
   .container{
     max-width: 1100px;
     margin: 40px auto;
-    padding: 20px;
-    /* width: 100%;
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    background-color: red;*/        
+    padding: 20px;      
   }
 
   .intro{
     display: flex;
     align-items: center;
     gap: 40px;
-    /* display: flex; */
-    /* flex-direction: row; */
-    /* justify-content: center; */
-    /* align-items: center; */
-    /* text-align: center; */
-    /* margin-bottom: 20px; */
-    /* gap: 40px; */
-
   }
 
   .profile-card {
@@ -89,8 +74,7 @@
   .social-links .btn:hover {
     background: #e14b2f;
   }
-
-  /* Teks intro */
+  
   .intro-text p {
     margin-bottom: 8px;
     font-size: 30px;
@@ -129,12 +113,108 @@
     font-size: 15px;
     color: #555;
   }
+
+  .projects {
+    margin-top: 60px;
+    padding: 40px 20px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+  }
+
+  /* .project-tabs { */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* display: flex; */
+    /* justify-content: center; */
+    /* gap: 235px; */
+    /* margin-bottom: 36px; */
+    /* flex-wrap: wrap; */
+    /* margin-bottom: 20px; */
+  /* } */
+
+  .project-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #d9534f;
+    margin-bottom: 25px;
+  }
+
+  .tab-btn {
+    background: #fff;
+    border: 2px solid #0066ff;
+    color: #0066ff;
+    padding: 8px 20px;
+    border-radius: 25px;    
+    font-size: 14px;
+    font-weight: 600;  
+    margin-bottom: 20px; 
+  }
+
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .project-item {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+  }
+
+  .project-item p {
+    line-height: 1.6;
+  }
+    
+  @media (max-width: 992px) {
+    .intro {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .profile-card {
+      width: 100%;
+      max-width: 300px;
+    }
+
+    .intro-text p {
+      font-size: 24px;
+    }
+
+    .highlight {
+      font-size: 28px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .project-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 500px) {
+    .project-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .tab-btn {
+      width: 100%;
+    }
+  }
+
   </style>
 </head>
 
 
 <body>
   <div class="container">
+
     <div class="intro">    
       <div class="profile-card">
         <img src="assets/profil.svg" alt="Foto Profil" class="profile-img">
@@ -151,13 +231,41 @@
         <p><strong>my name is</strong></p>
         <h1 class="highlight">Ferdinan Sule</h1>
 
-        <p>click here to see my CV</p>
+        <p style="font-size: 16px;">click here to see my CV</p>
         <a href="#" class="btn cv-btn">CV prikitiew</a>
         <p class="desc" style="max-width: fit-content;">
           lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
         </p>
       </div>
     </div>
+    
+    <div class="projects">
+      <h2 class="project-title">My Projects</h2>      
+      <div class="project-grid"> 
+
+        <div>
+          <button class="tab-btn">TV Serials</button>
+          <div class="project-item">          
+            <p>Awas Ada Sule<br>Awas Ada Sule 2</p>
+          </div>
+        </div>  
+
+        <div>
+          <button class="tab-btn">Movies</button>
+          <div class="project-item">          
+            <p>Janda Kembang<br>Sule, Ay Need You</p>
+          </div>
+        </div>  
+
+        <div>
+          <button class="tab-btn">Music Videos</button>
+          <div class="project-item">          
+            <p>Berona Bermuara</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
   </div>
 
 
